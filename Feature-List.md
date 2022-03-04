@@ -2,4 +2,9 @@
 * Users can create an account
 * Registered users can log in and log out
 * Logged in users are redirected to a home page
-* Logged out user are redirected to a splash page
+* Logged out users are redirected to a splash page
+
+## 2. Create Listings
+* Logged in users may create listings
+* Logged in users may edit their own listings
+* Logged in users may delete their own listings
