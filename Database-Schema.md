@@ -12,8 +12,25 @@
 | column name | data type | details | 
 | ----------- | ----------- | ----------- |
  | id | integer | not null, primary key | 
- | userId | integer | not null, foreign key | 
- | address | varchar | not null, unique |
- | city | varchar | not null, unique | 
- | state | varchar | not null, unique | 
- | country | varchar | not null, unique | 
+ | userId | integer | not null, foreign key |
+ | address | string | not null, unique |
+ | city | string | not null | 
+ | state | string | not null | 
+ | country | string | not null |
+ | image | text | not null | 
+ | createdAt | datetime | not null | 
+ | updatedAt | datetime | not null | 
+* `userId` references `User` table
+
+## `Reviews`
+| column name | data type | details | 
+| ----------- | ----------- | ----------- |
+ | id | integer | not null, primary key | 
+ | userId | integer | not null, foreign key |
+ | listingId | integer | not null, foreign key |
+ | reviewText | text | not null | 
+ | rating | integer | not null | 
+ | createdAt | datetime | not null | 
+ | updatedAt | datetime | not null | 
+* `userId` references `Users` table
+* `listingId` references `Listings` table
