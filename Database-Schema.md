@@ -20,7 +20,7 @@
  | image | text | not null | 
  | createdAt | datetime | not null | 
  | updatedAt | datetime | not null | 
-* `userId` references `User` table
+* `userId` references `Users` table
 
 ## `Reviews`
 | column name | data type | details | 
