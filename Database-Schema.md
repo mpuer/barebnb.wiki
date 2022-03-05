@@ -34,3 +34,7 @@
  | updatedAt | datetime | not null | 
 * `userId` references `Users` table
 * `listingId` references `Listings` table
+
+
+![barebnb](https://user-images.githubusercontent.com/88907111/156896681-f21075fb-2493-40f3-8a30-2a7b9708740d.png)
+
